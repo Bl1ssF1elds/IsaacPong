@@ -51,6 +51,7 @@ export var paddleSound = new soundFile("paddle1.mp3");
 soundArray.push(paddleSound);
 
 export var scoreSound = new soundFile("score.mp3");
+scoreSound.player.volume.value = 0;
 soundArray.push(scoreSound);
 
 export var ambientSound = new soundFile("bgMusic4Slow.mp3");
