@@ -44,20 +44,20 @@ export var soundArray = []; //list of sounds loaded
 //Here is where all the Sound File Players Start
 
 export var wallSound = new soundFile("paddle2.mp3");//load sound
-wallSound.player.volume.value = 0;
+wallSound.player.volume.value = 2;
 soundArray.push(wallSound); //add sound to list of sounds
 
 export var paddleSound = new soundFile("paddle1.mp3");
 soundArray.push(paddleSound);
 
 export var scoreSound = new soundFile("score.mp3");
-scoreSound.player.volume.value = 0;
+scoreSound.player.volume.value = 2;
 soundArray.push(scoreSound);
 
 export var ambientSound = new soundFile("bgMusic4Slow.mp3");
 soundArray.push(ambientSound);
 ambientSound.player.loop = true; //turn on looping
-ambientSound.player.volume.value = 2; //turn down volume
+ambientSound.player.volume.value = 4; //turn down volume
 
 export var adventureMusic = new soundFile("silence.mp3");
 soundArray.push(adventureMusic);
